@@ -1,0 +1,16 @@
+# Backend on Render. The website runs on Vercel (root directory: frontend), the database on Neon.
+services:
+  - type: web
+    name: evidentia-api
+    runtime: docker
+    plan: free
+    region: singapore
+    rootDir: backend
+    healthCheckPath: /api/v1/health
+    envVars:
+      - { key: EVIDENTIA_DATABASE_URL, sync: false }
+      - { key: EVIDENTIA_CORS_ORIGINS, sync: false }
+      - { key: EVIDENTIA_SETUP_CODE, generateValue: true }
+      - { key: EVIDENTIA_COOKIE_SECURE, value: "true" }
+      - { key: EVIDENTIA_MAX_UPLOAD_MB, value: "10" }
+      - { key: EVIDENTIA_MAX_ROWS, value: "20000" }  # keeps memory below the free limit of 512 MB

@@ -1,0 +1,157 @@
+Nov  2 08:50:55 web01 sshd[18945]: Accepted publickey for meera from 198.51.100.40 port 58360 ssh2: ED25519 SHA256:example
+Nov  2 08:50:55 web01 sshd[28540]: pam_unix(sshd:session): session opened for user meera(uid=1000) by (uid=0)
+Nov  2 08:55:55 web01 sudo[10566]: meera : TTY=pts/0 ; PWD=/home/meera ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  2 10:52:52 web01 sshd[6078]: Accepted publickey for asha from 192.0.2.15 port 45691 ssh2: ED25519 SHA256:example
+Nov  2 10:52:52 web01 sshd[3952]: pam_unix(sshd:session): session opened for user asha(uid=1000) by (uid=0)
+Nov  2 10:57:52 web01 sudo[14159]: asha : TTY=pts/0 ; PWD=/home/asha ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  2 11:12:19 web01 sshd[6825]: Accepted publickey for meera from 198.51.100.40 port 38155 ssh2: ED25519 SHA256:example
+Nov  2 11:12:19 web01 sshd[9104]: pam_unix(sshd:session): session opened for user meera(uid=1000) by (uid=0)
+Nov  2 11:25:20 web01 sshd[4479]: Accepted publickey for dev from 192.0.2.21 port 57094 ssh2: ED25519 SHA256:example
+Nov  2 11:25:20 web01 sshd[9576]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov  2 11:30:20 web01 sudo[1840]: dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  2 15:52:29 web01 sshd[9904]: Accepted publickey for dev from 192.0.2.21 port 56229 ssh2: ED25519 SHA256:example
+Nov  2 15:52:29 web01 sshd[7338]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov  2 15:57:29 web01 sudo[10490]: dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  2 16:14:22 web01 sshd[29837]: Accepted publickey for meera from 198.51.100.40 port 57804 ssh2: ED25519 SHA256:example
+Nov  2 16:14:22 web01 sshd[13202]: pam_unix(sshd:session): session opened for user meera(uid=1000) by (uid=0)
+Nov  2 16:19:22 web01 sudo[20852]: meera : TTY=pts/0 ; PWD=/home/meera ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  2 16:43:14 web01 sshd[2928]: Accepted publickey for dev from 192.0.2.21 port 55072 ssh2: ED25519 SHA256:example
+Nov  2 16:43:14 web01 sshd[8272]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov  3 08:24:38 web01 sshd[10189]: Failed password for asha from 192.0.2.15 port 50524 ssh2
+Nov  3 08:24:47 web01 sshd[18518]: Accepted publickey for asha from 192.0.2.15 port 47002 ssh2: ED25519 SHA256:example
+Nov  3 08:24:47 web01 sshd[22233]: pam_unix(sshd:session): session opened for user asha(uid=1000) by (uid=0)
+Nov  3 09:22:41 web01 sshd[14526]: Accepted publickey for dev from 192.0.2.21 port 32177 ssh2: ED25519 SHA256:example
+Nov  3 09:22:41 web01 sshd[7641]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov  3 12:11:27 web01 sshd[25475]: Accepted publickey for dev from 192.0.2.21 port 44284 ssh2: ED25519 SHA256:example
+Nov  3 12:11:27 web01 sshd[20292]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov  3 12:16:27 web01 sudo[19301]: dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  3 13:41:22 web01 sshd[8642]: Accepted publickey for asha from 192.0.2.15 port 35286 ssh2: ED25519 SHA256:example
+Nov  3 13:41:22 web01 sshd[10997]: pam_unix(sshd:session): session opened for user asha(uid=1000) by (uid=0)
+Nov  3 13:46:22 web01 sudo[27128]: asha : TTY=pts/0 ; PWD=/home/asha ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  3 14:41:47 web01 sshd[17658]: Accepted publickey for asha from 192.0.2.15 port 55074 ssh2: ED25519 SHA256:example
+Nov  3 14:41:47 web01 sshd[7393]: pam_unix(sshd:session): session opened for user asha(uid=1000) by (uid=0)
+Nov  3 16:35:27 web01 sshd[24205]: Failed password for meera from 198.51.100.40 port 32018 ssh2
+Nov  3 16:35:36 web01 sshd[10092]: Accepted publickey for meera from 198.51.100.40 port 37499 ssh2: ED25519 SHA256:example
+Nov  3 16:35:36 web01 sshd[26072]: pam_unix(sshd:session): session opened for user meera(uid=1000) by (uid=0)
+Nov  4 09:09:37 web01 sshd[16041]: Accepted publickey for asha from 192.0.2.15 port 39533 ssh2: ED25519 SHA256:example
+Nov  4 09:09:37 web01 sshd[1841]: pam_unix(sshd:session): session opened for user asha(uid=1000) by (uid=0)
+Nov  4 09:14:37 web01 sudo[23848]: asha : TTY=pts/0 ; PWD=/home/asha ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  4 15:46:13 web01 sshd[15553]: Accepted publickey for meera from 198.51.100.40 port 36272 ssh2: ED25519 SHA256:example
+Nov  4 15:46:13 web01 sshd[10568]: pam_unix(sshd:session): session opened for user meera(uid=1000) by (uid=0)
+Nov  4 15:51:13 web01 sudo[13505]: meera : TTY=pts/0 ; PWD=/home/meera ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  4 16:30:40 web01 sshd[23125]: Accepted publickey for dev from 192.0.2.21 port 54080 ssh2: ED25519 SHA256:example
+Nov  4 16:30:40 web01 sshd[11719]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov  4 16:35:40 web01 sudo[10469]: dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  4 17:10:37 web01 sshd[29225]: Accepted publickey for meera from 198.51.100.40 port 43448 ssh2: ED25519 SHA256:example
+Nov  4 17:10:37 web01 sshd[29491]: pam_unix(sshd:session): session opened for user meera(uid=1000) by (uid=0)
+Nov  5 09:09:41 web01 sshd[14412]: Accepted publickey for dev from 192.0.2.21 port 55355 ssh2: ED25519 SHA256:example
+Nov  5 09:09:41 web01 sshd[22352]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov  5 09:58:07 web01 sshd[2944]: Accepted publickey for asha from 192.0.2.15 port 33723 ssh2: ED25519 SHA256:example
+Nov  5 09:58:07 web01 sshd[3038]: pam_unix(sshd:session): session opened for user asha(uid=1000) by (uid=0)
+Nov  5 10:03:07 web01 sudo[6526]: asha : TTY=pts/0 ; PWD=/home/asha ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  5 11:28:09 web01 sshd[19725]: Accepted publickey for asha from 192.0.2.15 port 39513 ssh2: ED25519 SHA256:example
+Nov  5 11:28:09 web01 sshd[4181]: pam_unix(sshd:session): session opened for user asha(uid=1000) by (uid=0)
+Nov  5 12:32:19 web01 sshd[17119]: Accepted publickey for dev from 192.0.2.21 port 43455 ssh2: ED25519 SHA256:example
+Nov  5 12:32:19 web01 sshd[2208]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov  5 12:37:19 web01 sudo[15532]: dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  5 14:09:02 web01 sshd[17337]: Accepted publickey for meera from 198.51.100.40 port 37068 ssh2: ED25519 SHA256:example
+Nov  5 14:09:02 web01 sshd[7150]: pam_unix(sshd:session): session opened for user meera(uid=1000) by (uid=0)
+Nov  5 14:14:02 web01 sudo[9335]: meera : TTY=pts/0 ; PWD=/home/meera ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  5 14:25:47 web01 sshd[18898]: Failed password for dev from 192.0.2.21 port 31339 ssh2
+Nov  5 14:25:56 web01 sshd[20092]: Accepted publickey for dev from 192.0.2.21 port 46078 ssh2: ED25519 SHA256:example
+Nov  5 14:25:56 web01 sshd[9161]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov  5 14:30:56 web01 sudo[2165]: dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  5 17:08:14 web01 sshd[12905]: Accepted publickey for asha from 192.0.2.15 port 30307 ssh2: ED25519 SHA256:example
+Nov  5 17:08:14 web01 sshd[2467]: pam_unix(sshd:session): session opened for user asha(uid=1000) by (uid=0)
+Nov  6 08:29:13 web01 sshd[4829]: Accepted publickey for asha from 192.0.2.15 port 48525 ssh2: ED25519 SHA256:example
+Nov  6 08:29:13 web01 sshd[19668]: pam_unix(sshd:session): session opened for user asha(uid=1000) by (uid=0)
+Nov  6 09:12:45 web01 sshd[29059]: Accepted publickey for meera from 198.51.100.40 port 51862 ssh2: ED25519 SHA256:example
+Nov  6 09:12:45 web01 sshd[2981]: pam_unix(sshd:session): session opened for user meera(uid=1000) by (uid=0)
+Nov  6 10:00:13 web01 sshd[6421]: Accepted publickey for dev from 192.0.2.21 port 59483 ssh2: ED25519 SHA256:example
+Nov  6 10:00:13 web01 sshd[12029]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov  6 10:05:13 web01 sudo[16441]: dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  6 10:18:09 web01 sshd[14668]: Accepted publickey for asha from 192.0.2.15 port 37584 ssh2: ED25519 SHA256:example
+Nov  6 10:18:09 web01 sshd[29498]: pam_unix(sshd:session): session opened for user asha(uid=1000) by (uid=0)
+Nov  6 10:23:09 web01 sudo[11650]: asha : TTY=pts/0 ; PWD=/home/asha ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  6 10:39:38 web01 sshd[2459]: Accepted publickey for meera from 198.51.100.40 port 36267 ssh2: ED25519 SHA256:example
+Nov  6 10:39:38 web01 sshd[13936]: pam_unix(sshd:session): session opened for user meera(uid=1000) by (uid=0)
+Nov  6 14:12:45 web01 sshd[2327]: Accepted publickey for dev from 192.0.2.21 port 54403 ssh2: ED25519 SHA256:example
+Nov  6 14:12:45 web01 sshd[17196]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov  6 14:17:45 web01 sudo[15093]: dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  6 15:35:43 web01 sshd[14762]: Accepted publickey for dev from 192.0.2.21 port 56700 ssh2: ED25519 SHA256:example
+Nov  6 15:35:43 web01 sshd[18302]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov  6 15:36:37 web01 sshd[17265]: Accepted publickey for meera from 198.51.100.40 port 42851 ssh2: ED25519 SHA256:example
+Nov  6 15:36:37 web01 sshd[3437]: pam_unix(sshd:session): session opened for user meera(uid=1000) by (uid=0)
+Nov  6 15:40:43 web01 sudo[27260]: dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  7 02:12:00 web01 sshd[11015]: Failed password for root from 203.0.113.77 port 48623 ssh2
+Nov  7 02:12:04 web01 sshd[26783]: Failed password for invalid user admin from 203.0.113.77 port 46602 ssh2
+Nov  7 02:12:08 web01 sshd[15485]: Failed password for invalid user test from 203.0.113.77 port 50232 ssh2
+Nov  7 02:12:11 web01 sshd[26265]: Failed password for invalid user oracle from 203.0.113.77 port 38247 ssh2
+Nov  7 02:12:15 web01 sshd[12142]: Failed password for invalid user ubuntu from 203.0.113.77 port 51695 ssh2
+Nov  7 02:12:17 web01 sshd[20844]: Failed password for invalid user postgres from 203.0.113.77 port 32705 ssh2
+Nov  7 02:12:19 web01 sshd[21385]: Failed password for invalid user git from 203.0.113.77 port 56510 ssh2
+Nov  7 02:12:22 web01 sshd[13189]: Failed password for root from 203.0.113.77 port 59553 ssh2
+Nov  7 02:12:25 web01 sshd[12483]: Failed password for invalid user admin from 203.0.113.77 port 56014 ssh2
+Nov  7 02:12:29 web01 sshd[4062]: Failed password for invalid user test from 203.0.113.77 port 58941 ssh2
+Nov  7 02:12:31 web01 sshd[6887]: Failed password for invalid user oracle from 203.0.113.77 port 51157 ssh2
+Nov  7 02:12:34 web01 sshd[11704]: Failed password for invalid user ubuntu from 203.0.113.77 port 42186 ssh2
+Nov  7 02:12:36 web01 sshd[1759]: Failed password for invalid user postgres from 203.0.113.77 port 58943 ssh2
+Nov  7 02:12:40 web01 sshd[25724]: Failed password for invalid user git from 203.0.113.77 port 47168 ssh2
+Nov  7 02:12:45 web01 sshd[12764]: Failed password for root from 203.0.113.77 port 56250 ssh2
+Nov  7 02:12:49 web01 sshd[6192]: Failed password for invalid user admin from 203.0.113.77 port 33224 ssh2
+Nov  7 02:12:52 web01 sshd[22659]: Failed password for invalid user test from 203.0.113.77 port 46228 ssh2
+Nov  7 02:12:55 web01 sshd[25911]: Failed password for invalid user oracle from 203.0.113.77 port 32519 ssh2
+Nov  7 02:13:00 web01 sshd[6636]: Failed password for invalid user ubuntu from 203.0.113.77 port 33828 ssh2
+Nov  7 02:13:04 web01 sshd[25418]: Failed password for invalid user postgres from 203.0.113.77 port 52131 ssh2
+Nov  7 02:13:07 web01 sshd[28238]: Failed password for invalid user git from 203.0.113.77 port 55777 ssh2
+Nov  9 09:32:17 web01 sshd[19427]: Accepted publickey for dev from 192.0.2.21 port 56818 ssh2: ED25519 SHA256:example
+Nov  9 09:32:17 web01 sshd[26348]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov  9 10:00:22 web01 sshd[29718]: Accepted publickey for asha from 192.0.2.15 port 49988 ssh2: ED25519 SHA256:example
+Nov  9 10:00:22 web01 sshd[9432]: pam_unix(sshd:session): session opened for user asha(uid=1000) by (uid=0)
+Nov  9 10:05:22 web01 sudo[27537]: asha : TTY=pts/0 ; PWD=/home/asha ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  9 10:49:15 web01 sshd[3789]: Accepted publickey for meera from 198.51.100.40 port 32448 ssh2: ED25519 SHA256:example
+Nov  9 10:49:15 web01 sshd[18805]: pam_unix(sshd:session): session opened for user meera(uid=1000) by (uid=0)
+Nov  9 12:10:35 web01 sshd[20480]: Failed password for meera from 198.51.100.40 port 52787 ssh2
+Nov  9 12:10:44 web01 sshd[17018]: Accepted publickey for meera from 198.51.100.40 port 33700 ssh2: ED25519 SHA256:example
+Nov  9 12:10:44 web01 sshd[19376]: pam_unix(sshd:session): session opened for user meera(uid=1000) by (uid=0)
+Nov  9 13:46:37 web01 sshd[3611]: Failed password for meera from 198.51.100.40 port 41880 ssh2
+Nov  9 13:46:46 web01 sshd[29805]: Accepted publickey for meera from 198.51.100.40 port 55152 ssh2: ED25519 SHA256:example
+Nov  9 13:46:46 web01 sshd[18137]: pam_unix(sshd:session): session opened for user meera(uid=1000) by (uid=0)
+Nov  9 14:02:03 web01 sshd[14229]: Accepted publickey for asha from 192.0.2.15 port 54461 ssh2: ED25519 SHA256:example
+Nov  9 14:02:03 web01 sshd[13794]: pam_unix(sshd:session): session opened for user asha(uid=1000) by (uid=0)
+Nov  9 14:07:03 web01 sudo[1107]: asha : TTY=pts/0 ; PWD=/home/asha ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov  9 15:18:46 web01 sshd[19042]: Accepted publickey for asha from 192.0.2.15 port 37285 ssh2: ED25519 SHA256:example
+Nov  9 15:18:46 web01 sshd[2749]: pam_unix(sshd:session): session opened for user asha(uid=1000) by (uid=0)
+Nov 10 01:36:00 web01 sshd[23536]: Failed password for dev from 203.0.113.142 port 57943 ssh2
+Nov 10 01:36:08 web01 sshd[8780]: Failed password for dev from 203.0.113.142 port 49629 ssh2
+Nov 10 01:36:22 web01 sshd[8245]: Failed password for dev from 203.0.113.142 port 53055 ssh2
+Nov 10 01:36:29 web01 sshd[25434]: Failed password for dev from 203.0.113.142 port 37548 ssh2
+Nov 10 01:36:37 web01 sshd[18359]: Failed password for dev from 203.0.113.142 port 50538 ssh2
+Nov 10 01:36:52 web01 sshd[27307]: Failed password for dev from 203.0.113.142 port 59459 ssh2
+Nov 10 01:37:00 web01 sshd[27787]: Failed password for dev from 203.0.113.142 port 43128 ssh2
+Nov 10 01:37:08 web01 sshd[14486]: Failed password for dev from 203.0.113.142 port 44361 ssh2
+Nov 10 01:37:18 web01 sshd[7025]: Failed password for dev from 203.0.113.142 port 38234 ssh2
+Nov 10 01:37:32 web01 sshd[16025]: Accepted password for dev from 203.0.113.142 port 51515 ssh2
+Nov 10 01:39:32 web01 sudo[23717]: dev : TTY=pts/1 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Nov 10 08:54:13 web01 sshd[27160]: Failed password for dev from 192.0.2.21 port 50347 ssh2
+Nov 10 08:54:22 web01 sshd[12989]: Accepted publickey for dev from 192.0.2.21 port 59010 ssh2: ED25519 SHA256:example
+Nov 10 08:54:22 web01 sshd[17792]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov 10 11:57:03 web01 sshd[3192]: Accepted publickey for dev from 192.0.2.21 port 44556 ssh2: ED25519 SHA256:example
+Nov 10 11:57:03 web01 sshd[21597]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov 10 14:03:03 web01 sshd[14843]: Accepted publickey for meera from 198.51.100.40 port 45685 ssh2: ED25519 SHA256:example
+Nov 10 14:03:03 web01 sshd[4872]: pam_unix(sshd:session): session opened for user meera(uid=1000) by (uid=0)
+Nov 10 15:28:48 web01 sshd[25861]: Accepted publickey for asha from 192.0.2.15 port 37657 ssh2: ED25519 SHA256:example
+Nov 10 15:28:48 web01 sshd[16946]: pam_unix(sshd:session): session opened for user asha(uid=1000) by (uid=0)
+Nov 11 09:08:56 web01 sshd[24448]: Failed password for dev from 192.0.2.21 port 55762 ssh2
+Nov 11 09:09:05 web01 sshd[16867]: Accepted publickey for dev from 192.0.2.21 port 49693 ssh2: ED25519 SHA256:example
+Nov 11 09:09:05 web01 sshd[18246]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov 11 09:14:05 web01 sudo[9042]: dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov 11 10:27:24 web01 sshd[24282]: Accepted publickey for dev from 192.0.2.21 port 30159 ssh2: ED25519 SHA256:example
+Nov 11 10:27:24 web01 sshd[6528]: pam_unix(sshd:session): session opened for user dev(uid=1000) by (uid=0)
+Nov 11 10:32:24 web01 sudo[11217]: dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Nov 11 11:31:48 web01 sshd[5892]: Accepted publickey for asha from 192.0.2.15 port 53157 ssh2: ED25519 SHA256:example
+Nov 11 11:31:48 web01 sshd[11700]: pam_unix(sshd:session): session opened for user asha(uid=1000) by (uid=0)
+Nov 11 14:25:44 web01 sshd[18828]: Accepted publickey for meera from 198.51.100.40 port 40265 ssh2: ED25519 SHA256:example
+Nov 11 14:25:44 web01 sshd[16303]: pam_unix(sshd:session): session opened for user meera(uid=1000) by (uid=0)
+Nov 11 16:03:06 web01 sshd[6911]: Accepted publickey for meera from 198.51.100.40 port 55122 ssh2: ED25519 SHA256:example
+Nov 11 16:03:06 web01 sshd[29309]: pam_unix(sshd:session): session opened for user meera(uid=1000) by (uid=0)

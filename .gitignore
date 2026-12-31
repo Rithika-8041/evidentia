@@ -1,0 +1,24 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+backend/model_store/
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+ml_lab/data/
+ml_lab/adapter/
+.DS_Store
+backend/backend.log
+
+# Datasets are downloaded separately and never committed
+*.csv
+*.parquet
+*.gz
+*.zip
+*.pcap
+*.log
+!samples/*
+.env.*
+!.env.example

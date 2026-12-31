@@ -1,0 +1,24 @@
+# Database only:   docker compose up -d db
+# Everything:      docker compose up --build
+# Ports are bound to this computer, because authentication is off by default.
+services:
+  db:
+    image: postgres:16-alpine
+    environment: { POSTGRES_USER: evidentia, POSTGRES_PASSWORD: evidentia, POSTGRES_DB: evidentia }
+    ports: ["127.0.0.1:5432:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docs/create-test-db.sql:/docker-entrypoint-initdb.d/create-test-db.sql:ro
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U evidentia"], interval: 3s, retries: 20 }
+  backend:
+    build: ./backend
+    environment: { EVIDENTIA_DATABASE_URL: "postgresql+psycopg://evidentia:evidentia@db:5432/evidentia" }
+    depends_on: { db: { condition: service_healthy } }
+    ports: ["127.0.0.1:8000:8000"]
+  frontend:
+    build:
+      context: ./frontend
+      args: { BACKEND_URL: "http://backend:8000" }
+    depends_on: [backend]
+    ports: ["127.0.0.1:3000:3000"]
+volumes: { pgdata: {} }
